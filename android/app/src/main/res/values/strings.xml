@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lyraa</string>
+    <string name="title_activity_main">Lyraa</string>
+    <string name="package_name">com.lyraa.assistant</string>
+    <string name="custom_url_scheme">com.lyraa.assistant</string>
+</resources>
